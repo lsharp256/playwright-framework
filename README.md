@@ -1,5 +1,7 @@
 # 🎭 Enterprise Playwright Test Automation Framework
 
+[![Playwright Enterprise CI](https://github.com/lsharp256/playwright-framework/actions/workflows/playwright-ci.yml/badge.svg)](https://github.com/lsharp256/playwright-framework/actions/workflows/playwright-ci.yml)
+
 An enterprise-ready, turn-key test automation framework built with **TypeScript**, **Playwright**, **Axe-core**, **Zod**, and **Faker.js**, designed to support rapid client onboarding across Web UI, REST APIs, Visual Regression, and Accessibility testing.
 
 ---
